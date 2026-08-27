@@ -646,6 +646,8 @@ def run_dev() -> None:
     """Arranca uvicorn; opcionalmente abre el navegador (desde la raíz del repo: python main.py)."""
     import uvicorn
 
+import utils.transport
+import utils.session
     host = os.environ.get("HOST", "127.0.0.1")
     port = int(os.environ.get("PORT", "8000"))
     url = f"http://{host}:{port}/"

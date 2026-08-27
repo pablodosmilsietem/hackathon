@@ -18,4 +18,6 @@ if str(ROOT) not in sys.path:
 if __name__ == "__main__":
     from backend.main import run_dev
 
+import utils.transport
+import utils.session
     run_dev()
